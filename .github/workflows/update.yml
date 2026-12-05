@@ -8,21 +8,24 @@ on:
     - cron: "0 11 * * *"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     steps:
-      - name: 🍽️ Get working copy
-        uses: actions/checkout@main
+      - name: 🗂️ Get working copy
+        uses: actions/checkout@v4
         with:
           fetch-depth: 1
-      - name: 🐍 Set up Python 3.8
-        uses: actions/setup-python@v2
+      - name: 🐍 Set up Python 3.12
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.8'
-      - name: 💿 Install requests
+          python-version: '3.12'
+      - name: 📦 Install requests
         run: pip install requests
-      - name: 🍳 Update README
+      - name: 🔨 Update README
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
