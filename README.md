@@ -10,20 +10,20 @@ If you feel like my projects have been helpful, feel free to donate here!
 ## Projects
 <!-- Projects-START -->
 
-### Home Assistant (Updated as of 2026-12-18)
+### Home Assistant (Updated as of 2026-12-19)
 
 | Project | Lower bounds users | Upper bounds users |
 | ------- | ------------------ | ------------------ |
-| [Roborock Custom Integration](https://github.com/humbertogontijo/homeassistant-roborock) | 576 | 2183 |
+| [Roborock Custom Integration](https://github.com/humbertogontijo/homeassistant-roborock) | 574 | 2176 |
 | [Snoo HACS Integration](https://github.com/Lash-L/snoo-hacs) | 2 | 7 |
-| [Roborock Core Integration](https://www.home-assistant.io/integrations/roborock) | 62958 | 238612 |
-| [Anova Core Integration](https://www.home-assistant.io/integrations/anova) | 495 | 1876 |
-| [Oral-B Core Integration](https://www.home-assistant.io/integrations/oralb) | 17970 | 68106 |
-| [Snoo Core Integration](https://www.home-assistant.io/integrations/snoo) | 110 | 416 |
+| [Roborock Core Integration](https://www.home-assistant.io/integrations/roborock) | 63078 | 239150 |
+| [Anova Core Integration](https://www.home-assistant.io/integrations/anova) | 494 | 1872 |
+| [Oral-B Core Integration](https://www.home-assistant.io/integrations/oralb) | 17987 | 68195 |
+| [Snoo Core Integration](https://www.home-assistant.io/integrations/snoo) | 110 | 417 |
 | [Harbor Sleep Core Integration](https://www.home-assistant.io/integrations/harbor) | 7 | 26 |
-| [Roborock Local Server App](https://github.com/Python-roborock/local_roborock_server) | 133 | 538 |
+| [Roborock Local Server App](https://github.com/Python-roborock/local_roborock_server) | 134 | 542 |
 
-[Roborock Local Server](https://github.com/Python-roborock/local_roborock_server) also has ⭐ 1566 stars on GitHub. Its row above only counts
+[Roborock Local Server](https://github.com/Python-roborock/local_roborock_server) also has ⭐ 1571 stars on GitHub. Its row above only counts
 the Home Assistant app, so anyone running the standalone Docker image isn't included.
 <!-- Projects-END -->
 
