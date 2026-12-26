@@ -10,20 +10,20 @@ If you feel like my projects have been helpful, feel free to donate here!
 ## Projects
 <!-- Projects-START -->
 
-### Home Assistant (Updated as of 2026-12-25)
+### Home Assistant (Updated as of 2026-12-26)
 
 | Project | Lower bounds users | Upper bounds users |
 | ------- | ------------------ | ------------------ |
 | [Roborock Custom Integration](https://github.com/humbertogontijo/homeassistant-roborock) | 557 | 2112 |
 | [Snoo HACS Integration](https://github.com/Lash-L/snoo-hacs) | 2 | 7 |
-| [Roborock Core Integration](https://www.home-assistant.io/integrations/roborock) | 64039 | 242831 |
-| [Anova Core Integration](https://www.home-assistant.io/integrations/anova) | 502 | 1903 |
-| [Oral-B Core Integration](https://www.home-assistant.io/integrations/oralb) | 18061 | 68486 |
+| [Roborock Core Integration](https://www.home-assistant.io/integrations/roborock) | 64264 | 243774 |
+| [Anova Core Integration](https://www.home-assistant.io/integrations/anova) | 504 | 1911 |
+| [Oral-B Core Integration](https://www.home-assistant.io/integrations/oralb) | 18090 | 68621 |
 | [Snoo Core Integration](https://www.home-assistant.io/integrations/snoo) | 112 | 424 |
 | [Harbor Sleep Core Integration](https://www.home-assistant.io/integrations/harbor) | 7 | 26 |
-| [Roborock Local Server App](https://github.com/Python-roborock/local_roborock_server) | 144 | 583 |
+| [Roborock Local Server App](https://github.com/Python-roborock/local_roborock_server) | 145 | 587 |
 
-[Roborock Local Server](https://github.com/Python-roborock/local_roborock_server) also has ⭐ 1599 stars on GitHub. Its row above only counts
+[Roborock Local Server](https://github.com/Python-roborock/local_roborock_server) also has ⭐ 1607 stars on GitHub. Its row above only counts
 the Home Assistant app, so anyone running the standalone Docker image isn't included.
 <!-- Projects-END -->
 
